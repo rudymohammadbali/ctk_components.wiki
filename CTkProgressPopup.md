@@ -8,7 +8,7 @@
 progress_popup = CTkProgressPopup(master=app, title="Background Tasks", label="Label...", message="Do something...", side="right_bottom")
 progress_popup.update_label("New Label...") # This will update the label of the progress popup.
 progress_popup.update_message("New Message...") # This will update the message of the progress popup.
-progress_popup.update_progress(54) # This will update the progress bar of the progress popup (0-100).
+progress_popup.update_progress(0.50) # This will update the progress bar of the progress popup (0.0 - 1.0).
 progress_popup.cancel_task() # This will cancel the task and close the progress popup.
 ```
 
